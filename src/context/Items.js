@@ -4,7 +4,7 @@ const items = [
         id: 1,
         mergeable: true,
         selected: false,
-        imageRef: '../assets/'
+        imageRef: '../assets/items/glassBeaker.png'
     },
     {
         name: "Syringe",

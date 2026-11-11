@@ -14,12 +14,13 @@ function DialogueModal(){
     const [lineIndex, setLineIndex] = useState(false)
 
 
-    // const options = [
-    //     {Label: "I am of a superior race.", onSelect: () => {}  }
-    // ]
+    const options = [
+        {Label: "I am of a superior race.", onSelect: () => { console.log("accepted!"); setIsOpen(false) }  },
+        { label: "No, too risky",  onSelect: () => setIsOpen(false) }
+    ]
 
 
-    function handleDialogueBox(){
+    function handleDialogueBox({ children }){
         if (!isOpen){
             setLineIndex(0)
             setIsOpen(true)

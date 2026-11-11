@@ -1,9 +1,3 @@
-.medBayImg{
-    position: relative;
-    height: 100%;
-    width: 100%;
-}
-
 .mapBox{
     position: fixed;
     bottom: 17vh;
@@ -11,6 +5,13 @@
     width: 75vw;
 }
 
+.medBayImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+/* CSS for door in Medbay */
 .doorClicky{
     position: absolute;
     z-index: 1000000;
@@ -21,3 +22,138 @@
     margin-top: 47vh;
 
 }
+
+.drawerImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.drawerImgBox{
+    position: fixed;
+    bottom: 17vh;
+    height: 83vh;
+    width: 75vw;
+}
+
+/* CSS for drawer in Medbay*/
+.drawerClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 10vh;
+    width: 15vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 48vw;
+    margin-top: 52vh;
+}
+
+.drawerReturnButton{
+    position: absolute;
+    z-index: 1000;
+
+    margin-top: 75vh;
+    margin-left: 36vw;
+}
+
+.computerClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 17vh;
+    width: 12vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 33vw;
+    margin-top: 43vh;
+}
+
+.computerImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.computerImgBox{
+    position: fixed;
+    bottom: 17vh;
+    height: 83vh;
+    width: 75vw;
+}
+
+.podImgBox{
+    position: fixed;
+    bottom: 17vh;
+    height: 83vh;
+    width: 75vw;
+}
+
+.podImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.podClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 13vh;
+    width: 17vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 57vw;
+    margin-top: 60vh;
+}
+
+.missionImgBox{
+    position: fixed;
+    bottom: 17vh;
+    height: 83vh;
+    width: 75vw;
+}
+
+.missionImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.openClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 12vh;
+    width: 30vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 43vw;
+    margin-top: 43vh;
+}
+
+.openDrawerImgBox{
+    position: fixed;
+    bottom: 17vh;
+    height: 83vh;
+    width: 75vw;
+}
+
+.openDrawerImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.closeDrawerClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 12vh;
+    width: 30vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 43vw;
+    margin-top: 43vh;
+}
+

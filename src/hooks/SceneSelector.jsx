@@ -13,6 +13,12 @@ import MessHall from "../components/rooms/MessHall"
 import ScienceLab from "../components/rooms/ScienceLab"
 import StorageRoom from "../components/rooms/StorageRoom"
 import MedBayBroomCloset from "../components/rooms/MedBayBroomCloset"
+import MedbayDrawerCloseup from '../components/room-closeups/MedBayDrawerCloseup'
+import MedbayComputerCloseup from '../components/room-closeups/MedBayComputerCloseup'
+import MedbayPodCloseup from '../components/room-closeups/MedBayPodCloseup'
+import MissionCloseup from '../components/room-closeups/MedBayComputerMission'
+import CodeCloseup from '../components/room-closeups/MedBayComputerCode'
+import OpenDrawerCloseup from "../components/room-closeups/MedBayDrawerOpen"
 
 
 
@@ -39,8 +45,7 @@ function SelectScene({scene, setScene}){
 
     return(
         // scene == '' ? <X setScene={setScene}/> :
-        // ^^^ copy and paste for new scenes ^^^
-        
+        // ^^^ copy and paste for new scenes ^^
         
         scene == 'bridge' ? <Bridge setScene={setScene}/> :
         scene == 'cargohold' ? <CargoHold setScene={setScene}/> :
@@ -57,6 +62,13 @@ function SelectScene({scene, setScene}){
         scene == 'messhall' ? <MessHall setScene={setScene}/> :
         scene == 'sciencelab' ? <ScienceLab setScene={setScene}/> :
         scene == 'storageroom' ? <StorageRoom setScene={setScene}/> :
+        scene == 'drawer' ? <MedbayDrawerCloseup setScene={setScene}/> :
+        scene == 'computer' ? <MedbayComputerCloseup setScene={setScene} /> :
+        scene == 'pod' ? <MedbayPodCloseup setScene={setScene} /> :
+        scene == 'mission' ? <MissionCloseup setScene={setScene} /> :
+        scene == 'code' ? <CodeCloseup setScene={setScene} /> :
+        scene == 'open' ? <OpenDrawerCloseup setScene={setScene} /> :
+
 
         <p>The ship exploded and you are now floating out in space (room selector error) scene = {scene}</p>
     )

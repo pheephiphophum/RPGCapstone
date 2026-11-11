@@ -1,7 +1,6 @@
 import { Routes, Route } from 'react-router-dom'
 import { Link, useNavigate } from 'react-router-dom'
 import { useEffect, useState, useRef } from 'react'
-import DialogueModal from '../context/DialogueModal'
 import Background from '../assets/GUI/stars.gif'
 import Inventory from './InventoryPopup'
 import VisibilityToggle from '../hooks/ToggleVisibility'
@@ -30,9 +29,9 @@ function SpaceShip(){
     let mapHover = false
     const TransitionSound = new Audio(TransitionSfx)
     
-    useEffect(() => {   
-        TransitionSound.play()
-    }, [currentScene])
+    // useEffect(() => {   
+    //     TransitionSound.play()
+    // }, [currentScene])
     
     function mapClick(){
         mappy.play()
@@ -58,7 +57,7 @@ function SpaceShip(){
                 <img src={Background} className="bgImg"/>
             </Link>
             <div className='interactBox'>
-                <SelectScene  scene={currentScene} setScene={setCurrentScene}/>
+                <SelectScene  scene={currentScene} setScene={setCurrentScene} className='sceneClass'/>
 
                 <Modal open={isOpen}>
                     <Map />

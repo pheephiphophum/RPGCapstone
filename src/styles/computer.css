@@ -1,0 +1,48 @@
+.missionClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 3vh;
+    width: 3vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 5vw;
+    margin-top: 14vh;
+}
+
+.backArrowClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 4vh;
+    width: 3vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 5vw;
+    margin-top: 7vh;
+}
+
+.codeImgBox{
+    position: fixed;
+    bottom: 17vh;
+    height: 83vh;
+    width: 75vw;
+}
+
+.codeImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.codeClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 3vh;
+    width: 3vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 5vw;
+    margin-top: 18vh;
+}
