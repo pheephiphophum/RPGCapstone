@@ -7,6 +7,14 @@ import { useState } from 'react'
 function MedBay({setScene}){
     const [doorState, setDoorState] = useState(doorClosed)
 
+    function transitionDelay(){
+        setDoorState(doorGif)
+        setTimeout(() => {
+            setScene('broomcloset')
+        }, 1700)
+        
+    }
+
 
     return(
         <>
@@ -16,7 +24,7 @@ function MedBay({setScene}){
                 
             </div>
 
-            <div onClick={() => setScene('broomcloset')} className='doorClicky'>
+            <div onClick={transitionDelay} className='doorClicky'>
 
             </div>
         </>
