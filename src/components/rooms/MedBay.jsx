@@ -3,7 +3,6 @@ import { useState } from 'react'
 import MedBayMap from '../../assets/roomMaps/medbayMap.png'
 import doorGif from '../../assets/animationGIFs/Aperature-door-transperent.gif'
 import doorClosed from '../../assets/roomAssets/Aperature-door-closed.png'
-import { useState } from 'react'
 
 function MedBay({setScene}){
     const [doorState, setDoorState] = useState(doorClosed)
