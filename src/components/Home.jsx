@@ -9,16 +9,16 @@ function Home(){
         <>
             <div className='homeScreen'>
                 <div className='blackBox'>
-                    <h1>Can you escape ?</h1>
-                    <h2>Or will you be.. probed</h2>
-                    <p>A space-themed point and click puzzle RPG escape room</p>
+                    <h1>Invasion</h1>
+                    <h2>You are an alien, curious and bored,<br/> and something flys through space right by you.. inhabited and unexplored.</h2>
+                    <p>This is a point and click space-themed adventure game. <br/> Click around and see what you can do!</p>
                     <Link to='/spaceship'>
                         <button className='button'>START</button>
                     </Link>
                 </div>
-                <Link to='/stars'>
+                <div>
                     <img src={Background} className="bgImg"/>
-                </Link>
+                </div>
                 
                 
             </div>

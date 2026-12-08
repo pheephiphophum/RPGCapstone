@@ -29,6 +29,15 @@
     z-index: -100000000000000;
 }
 
+.nxBtn{
+    margin-left: 1vw;
+    margin-top: 4vh;
+}
+
+.lines{
+    margin-left: 1vw;
+}
+
 .textBox{
     z-index: 100000;
 }
@@ -36,11 +45,11 @@
 .dialogueBox{
     position: absolute;
     z-index: 10000000000000;
-    background-color: rgb(148, 116, 211);
-    border: 2px solid rgb(85, 17, 77);
-    color: red;
-    height: 17vh;
-    width: 100vw;
+    background: radial-gradient(circle, rgb(24, 24, 24), rgb(14, 13, 13));
+    border: 2px solid rgb(72, 54, 13);
+    color: white;
+    height: 16.7vh;
+    width: 99.7vw;
     margin-top: 48vh;
     margin-left: 0vw;
     left: -26.5vw;

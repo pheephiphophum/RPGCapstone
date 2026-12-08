@@ -19,7 +19,8 @@ import MedbayPodCloseup from '../components/room-closeups/MedBayPodCloseup'
 import MissionCloseup from '../components/room-closeups/MedBayComputerMission'
 import CodeCloseup from '../components/room-closeups/MedBayComputerCode'
 import OpenDrawerCloseup from "../components/room-closeups/MedBayDrawerOpen"
-
+import SafetyCloseup from "../components/room-closeups/ComputerSafetyCloseUp"
+import BirthdayCloseup from "../components/room-closeups/MedBayBirthdayCloseup"
 
 
 
@@ -68,6 +69,9 @@ function SelectScene({scene, setScene}){
         scene == 'mission' ? <MissionCloseup setScene={setScene} /> :
         scene == 'code' ? <CodeCloseup setScene={setScene} /> :
         scene == 'open' ? <OpenDrawerCloseup setScene={setScene} /> :
+        scene == 'safety' ? <SafetyCloseup setScene={setScene} /> :
+        scene == 'birthday' ? <BirthdayCloseup setScene={setScene} /> :
+
 
 
         <p>The ship exploded and you are now floating out in space (room selector error) scene = {scene}</p>

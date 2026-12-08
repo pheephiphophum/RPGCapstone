@@ -95,9 +95,26 @@ const trackMouseMove = (event) => {
     }
 const [coords, setCoords] = useState({ x: 0, y: 0 })
 
-
+phin edit 9/21/26
 drawings that we need
-- closeup of the pod
-- closeup of the computer (and all the other shits)
-- closeup of the desk 
+
+- closeup of recent safety concerns
+- closeup of birthday shoutouts
+- closeup patient tab
+- closeup of misc tab
+
+- finish dialogue for the doctor person, finish the item system, and then we're DONE
+
+for the UI
+we should probably make the mouse only display the crosshair when you hover over something you can interact with, instead of it being a crosshair all the time. that way it's obvious where things are
+
+we gotta figure out how to have it start and stop at certain indexes 
+and then we also gotta figure out how to do the same with options 
+
+and then we can finish the dialogue and set it up correctly 
+once we do that, we need to fix some GUI issues and then we GOTTA finish items, place them, and figure out how to make them go into the array of inventory items..... and then the merge button.............. and then making them interactable.........................
+
+sigh 
+we should just finish up until doing the inventory stuff and then wait for Monday with Ethan and Antonio
+but i'll finish the GUI and dialogue stuff over the weekend
 

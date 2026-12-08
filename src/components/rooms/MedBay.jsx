@@ -1,8 +1,14 @@
 import '../../styles/roomStyles.css'
+import { useState } from 'react'
 import MedBayMap from '../../assets/roomMaps/medbayMap.png'
 
 function MedBay({setScene}){
 
+
+
+    function HoverBox() {
+        const [isHovered, setIsHovered] = useState(false);
+    }
 
 
     return(
@@ -11,8 +17,16 @@ function MedBay({setScene}){
                 <img src={MedBayMap} className='medBayImg'/>
             </div>
 
-            <div onClick={() => setScene('broomcloset')} className='doorClicky'>
-
+            <div 
+            onClick={() => setScene('broomcloset')} 
+            className='doorClicky'
+            // onMouseEnter={() => setIsHovered(true)}
+            // onMouseLeave={() => setIsHovered(false)}
+            // style={{
+            //     cursour: 'pointer'
+            // }}
+            >
+                
             </div>
 
             <div onClick={() => setScene('drawer')} className='drawerClicky'>
