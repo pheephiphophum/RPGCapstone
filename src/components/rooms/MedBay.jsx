@@ -26,10 +26,9 @@ function MedBay({setScene}){
             <div className='mapBox'>
                 <img src={doorState} className='door' />
                 <img src={MedBayMap} className='medBayImg'/>
-                
             </div>
 
-            <div 
+            {/* <div 
             onClick={() => setScene('broomcloset')} 
             className='doorClicky'
             // onMouseEnter={() => setIsHovered(true)}
@@ -39,7 +38,7 @@ function MedBay({setScene}){
             // }}
             >
                 
-            </div>
+            </div> */}
 
             <div onClick={() => setScene('drawer')} className='drawerClicky'>
 
