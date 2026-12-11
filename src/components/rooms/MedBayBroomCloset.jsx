@@ -94,6 +94,10 @@ function MedBayBroomCloset({setScene}){
                 <img src={backReturnArrow} className='backArrow' />
             </div>
         
+            <div onClick={() => setScene('openlocker')} className='openLockerClicky'>
+                                
+            </div>
+                            
         </>
     )
 }
