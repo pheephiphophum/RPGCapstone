@@ -1,3 +1,19 @@
+img{
+    user-select: none;
+}
+
+div{
+    user-select: none;
+}
+
+p{
+    user-select: none;
+}
+
+button{
+    user-select: none;
+}
+
 .bgImg {
     height: 100vh;
     width: 100vw;

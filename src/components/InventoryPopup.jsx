@@ -30,7 +30,7 @@ function InventoryItem({ item }){
 
 function Inventory(){
     
-    let items = []
+    let items = ['thing']
 
 
 

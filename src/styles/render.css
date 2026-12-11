@@ -1,5 +1,21 @@
 /* this file is created to pre-render all the images used so it doesn't have to render upon loading that page */
 
+img{
+    user-select: none;
+}
+
+div{
+    user-select: none;
+}
+
+p{
+    user-select: none;
+}
+
+button{
+    user-select: none;
+}
+
 .littlebabies{
     position: absolute;
     height: 1px;

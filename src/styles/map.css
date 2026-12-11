@@ -1,3 +1,19 @@
+img{
+    user-select: none;
+}
+
+div{
+    user-select: none;
+}
+
+p{
+    user-select: none;
+}
+
+button{
+    user-select: none;
+}
+
 .mapHolder{
     position: fixed;
     background-color: rgb(0, 0, 0);
