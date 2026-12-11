@@ -21,6 +21,8 @@ import CodeCloseup from '../components/room-closeups/MedBayComputerCode'
 import OpenDrawerCloseup from "../components/room-closeups/MedBayDrawerOpen"
 import SafetyCloseup from "../components/room-closeups/ComputerSafetyCloseUp"
 import BirthdayCloseup from "../components/room-closeups/MedBayBirthdayCloseup"
+import PatientCloseup from '../components/room-closeups/ComputerPatientCloseup'
+import MiscCloseup from "../components/room-closeups/ComputerMiscCloseup"
 
 
 
@@ -53,7 +55,8 @@ function SelectScene({scene, setScene}){
         scene == 'commonroom' ? <CommonRoom setScene={setScene}/> :
         scene == 'dorm1' ? <Dorm1 setScene={setScene}/> :
         scene == 'dorm2' ? <Dorm2 setScene={setScene}/> :
-        scene == 'escapepod' ? <EscapePod setScene={setScene}/> :
+        scene == 'escapepod' ? <Escape
+Pod setScene={setScene}/> :
         scene == 'hallway1' ? <Hallway1 setScene={setScene}/> :
         scene == 'hallway2' ? <Hallway2 setScene={setScene}/> :
         scene == 'hallway3' ? <Hallway3 setScene={setScene}/> :
@@ -71,6 +74,8 @@ function SelectScene({scene, setScene}){
         scene == 'open' ? <OpenDrawerCloseup setScene={setScene} /> :
         scene == 'safety' ? <SafetyCloseup setScene={setScene} /> :
         scene == 'birthday' ? <BirthdayCloseup setScene={setScene} /> :
+        scene == 'patient' ? <PatientCloseup setScene={setScene}/> :
+        scene == 'misc' ? <MiscCloseup setScene={setScene}/> :
 
 
 

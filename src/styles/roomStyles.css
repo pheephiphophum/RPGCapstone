@@ -183,3 +183,52 @@
     width: 100%;
 }
 
+.patientImgBox{
+    position: fixed;
+    bottom: 17vh;
+    height: 83vh;
+    width: 75vw;
+}
+
+.patientImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.generalClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 8vh;
+    width: 10vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 7vw;
+    margin-top: 5vh;
+}
+
+.miscClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 8vh;
+    width: 10vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 49vw;
+    margin-top: 5vh;
+}
+
+.miscImgBox{
+    position: fixed;
+    bottom: 17vh;
+    height: 83vh;
+    width: 75vw;
+}
+
+.miscImg{
+    position: relative;
+    height: 100%;
+    width: 100%;
+}

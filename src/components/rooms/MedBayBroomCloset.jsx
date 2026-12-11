@@ -34,6 +34,7 @@ function MedBayBroomCloset({setScene}){
     const [lineIndex, setlineIndex] = useState(false)
     
     function handleDialogueBox({ children }){
+        console.log('oppeeeen', children)
         if (!isOpen){
             setlineIndex(0)
             setIsOpen(true)
@@ -45,22 +46,27 @@ function MedBayBroomCloset({setScene}){
     }
     
     const isLastLine = lineIndex === lines.length - 1
+    console.log(lineIndex)
+    if (lineIndex>4){
+        
+    }
     
     const options = [
         {label: "Say 'Yes' in your language.", onSelect: () => setlineIndex(3)},
         {label: "Stay silent.",  onSelect: () => setIsOpen(false)}
     ]
 
+
     return(
         <>
             <div className='invisGuyBox' onClick={handleDialogueBox}> 
                  {isOpen &&
                 <div className="dialogueBox" >
-
-                        <div className='textBox'> 
-                            <h1 className='lines'>{lines[lineIndex]}</h1>
-                            {/* <img src={dialogueBorder} className='boxImg'/> */}
-                        </div>
+                    
+                    <div className='textBox'> 
+                        <h1 className='lines'>{lines[lineIndex]}</h1>
+                        {/* <img src={dialogueBorder} className='boxImg'/> */}
+                     </div>
 
                     {!isLastLine &&
                         <button onClick={nextLine} className='nxBtn'>▶</button>}
@@ -75,7 +81,7 @@ function MedBayBroomCloset({setScene}){
                         </div>}
                 </div>}
             </div>
-                            
+          
             <div className='interactClosetBox'> 
                 <img src={MainImage} className='mainImg' />
             </div>

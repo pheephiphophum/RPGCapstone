@@ -33,6 +33,14 @@ function ComputerCloseup ({setScene}){
             <div onClick={() => setScene('birthday')} className='birthdayClicky'>
                 
             </div>
+
+            <div onClick={() => setScene('patient')} className='patientClicky'>
+                
+            </div>
+
+            <div onClick={() => setScene('misc')} className='miscClicky'>
+                
+            </div>
         
         </>
     )

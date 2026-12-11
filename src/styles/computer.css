@@ -83,3 +83,15 @@
     margin-left: 5vw;
     margin-top: 27vh;
 }
+
+.patientClicky{
+    position: absolute;
+    z-index: 1000000;
+    height: 8vh;
+    width: 15vw;
+
+    /* background-color: rgb(42, 140, 165); */
+
+    margin-left: 16vw;
+    margin-top: 5vh;
+}
