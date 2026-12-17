@@ -1,37 +1,39 @@
 const items = [
     {
-        name: "Glass Bottle",
+        name: "Glass Flask",
         id: 1,
         mergeable: true,
         selected: false,
-        imageRef: '../assets/items/glassBeaker.png'
+        imageRef: '/items/glassFlask.png'
     },
     {
         name: "Syringe",
         id: 2,
         mergeable: false,
         selected: false,
-        imageRef: '../assets/'
+        imageRef: '/items/'
     },
     {
         name: "Blood Sample",
         id: 3,
         mergeable: true,
         selected: false,
-        imageRef: '../assets/'
+        imageRef: '/items/'
     },
     {
         name: "Chemical X",
         id: 4,
         mergeable: true,
         selected: false,
-        imageRef: '../assets/'
+        imageRef: '/items/'
     },
     {
         name: "Toxin",
         id: 5,
         mergeable: false,
         selected: false,
-        imageRef: '../assets/'
+        imageRef: '/items/'
     },
 ]
+
+export default items
